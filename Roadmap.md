@@ -4,3 +4,5 @@
 - [ ] Scaffolding test, fixture generation
 - [ ] Migration references. e.g addReference('products','user',$options) which will create user_id field. With option to create foreignKey and addIndex.
 - [ ] Email Library Add message method, default html, auto convert html if template not available. Due to anti-spam considerations.
+- [ ] Improve Date helper
+      [ ] - time ago in words e.g about 15 hours,3 minutes less than a minute ago
