@@ -8,3 +8,4 @@
       [ ] - time ago in words e.g about 15 hours,3 minutes less than a minute ago
 - [ ] API Controller
 - [ ] AuthComponent run isAuthorized method, pass user or null and must return true to allow.
+- [ ] Model/Collection should be either Model/Results or Model/Entities
