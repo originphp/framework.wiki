@@ -6,6 +6,6 @@
 - [ ] Email Library Add message method, default html, auto convert html if template not available. Due to anti-spam considerations.
 - [ ] Improve Date helper
       [ ] - time ago in words e.g about 15 hours,3 minutes less than a minute ago
-- [ ] API Controller
-- [ ] AuthComponent run isAuthorized method, pass user or null and must return true to allow.
+- [x] API Authentication
+- [x] AuthComponent run isAuthorized method, pass user or null and must return true to allow.
 - [ ] Model/Collection should be either Model/Results or Model/Entities
