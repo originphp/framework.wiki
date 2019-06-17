@@ -1,5 +1,8 @@
 # OriginPHP Roadmap
 
+- [ ] CSRF form protection middleware
+- [ ] Amazon S3 Storage engine
+- [ ] SQL lite database engine
 - [ ] Scaffolding with table creation
 - [ ] Scaffolding test, fixture generation.
 - [ ] Migration references. e.g addReference('products','user',$options) which will create user_id field. With option to create foreignKey and addIndex.
