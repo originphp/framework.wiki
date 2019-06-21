@@ -15,3 +15,4 @@
 - [x] AuthComponent run isAuthorized method, pass user or null and must return true to allow.
 - [ ] Model/Collection should be either Model/Results or Model/Entities
 - [ ] Logger to be refactored so that can use other Loggers. Look at DIC
+- [ ] Currently some logic for generating view is in the controller, this maybe should be changed to JsonView, XmlView etc.
