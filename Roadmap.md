@@ -18,3 +18,4 @@
 - [ ] Currently some logic for generating view is in the controller, this maybe should be changed to JsonView, XmlView etc.
 - [ ] Make project typesafe
 - [ ] PSR 16
+- [ ] Refactor Html2Text - checking for issues with attributes etc
