@@ -1,7 +1,7 @@
 # OriginPHP Roadmap
 
-- [ ] Setup testing on Travis CI
-- [x] CSRF form protection middleware
+- [X] Setup testing on Travis CI
+- [X] CSRF form protection middleware
 - [ ] Amazon S3 Storage engine
 - [ ] SQL lite database engine
 - [ ] Scaffolding with table creation
@@ -12,9 +12,12 @@
 - [X] Email Library Add message method, default html, auto convert html if template not available. Due to anti-spam considerations.
 - [ ] Improve Date helper
       [ ] - time ago in words e.g about 15 hours,3 minutes less than a minute ago
-- [x] API Authentication
-- [x] AuthComponent run isAuthorized method, pass user or null and must return true to allow.
+- [X] API Authentication
+- [X] AuthComponent run isAuthorized method, pass user or null and must return true to allow.
 - [ ] Model/Collection should be either Model/Results or Model/Entities
 - [ ] Currently some logic for generating view is in the controller, this maybe should be changed to JsonView, XmlView etc.
-- [ ] Look at using strict type declartaions
-- [x] Refactor Html2Text
+- [X] Refactor Html2Text
+
+## 2.0 (ideas)
+Ideas for 2.x
+- [ ] PHPUnit 8.x support
