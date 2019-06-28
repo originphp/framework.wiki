@@ -18,6 +18,9 @@
 - [ ] Currently some logic for generating view is in the controller, this maybe should be changed to JsonView, XmlView etc.
 - [X] Refactor Html2Text
 
+## Other ideas
+- [ ] Queue multiple engines, e.g beanstalk, redis etc
+
 ## 2.0 (ideas)
 Ideas for 2.x
 - [ ] PHPUnit 8.x support
