@@ -1,5 +1,5 @@
 # OriginPHP Roadmap
-
+- [ ] Migration create medium text columns
 - [X] Setup testing on Travis CI
 - [X] CSRF form protection middleware
 - [ ] Amazon S3 Storage engine
@@ -15,7 +15,7 @@
 - [X] API Authentication
 - [X] AuthComponent run isAuthorized method, pass user or null and must return true to allow.
 - [ ] Model/Collection should be either Model/Results or Model/Entities
-- [ ] Currently some logic for generating view is in the controller, this maybe should be changed to JsonView, XmlView etc.
+- [X] Currently some logic for generating view is in the controller, this maybe should be changed to JsonView, XmlView etc.
 - [X] Refactor Html2Text
 
 ## Other ideas
