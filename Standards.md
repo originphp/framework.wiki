@@ -1,4 +1,6 @@
-What I want to acheive
+It is getting rather confusing trying to ensure its all 100% the same, so I am going to document this to help make decisions.
+
 - [ ] All properties should should be defined as protected or private.
 - [ ] When property is needed outside create getter/setter
-- [ ] Getters setters should use same name as property
+- [ ] Getters setters should use same name as property.
+- [ ] If the user does not need adjust then it should be only getter, not setter.
