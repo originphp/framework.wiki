@@ -8,4 +8,4 @@ It is getting rather confusing trying to ensure its all 100% the same, so I am g
 
 ## Issues
 
-- [ ] Custom Validation rules, need to be public because they are called from outside the model. How to deal with this.
+- [ ] Custom Validation rules, need to be public because they are called from outside the model. How to deal with this? For user to test, it needs to public as well.
