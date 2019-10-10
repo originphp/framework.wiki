@@ -5,6 +5,6 @@
 - [ ] SQL lite database engine
 - [ ] Multiple Email Engines. E.g MailGun, refactor to use Socket
 - [ ] Soft Delete Concern
-- [ ] Exception generator
+- [X] Exception generator
 - [ ] Fixture Generator (solo)
-- [ ] Query Object - For complex queries to reduce repo bloat
+- [X] Query Object - For complex queries to reduce repo bloat
