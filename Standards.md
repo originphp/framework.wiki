@@ -4,3 +4,8 @@ It is getting rather confusing trying to ensure its all 100% the same, so I am g
 - [ ] When property is needed outside create getter/setter
 - [ ] Getters setters should use same name as property.
 - [ ] If the user does not need adjust then it should be only getter, not setter.
+
+
+## Issues
+
+- [ ] Custom Validation rules, need to be public because they are called from outside the model. How to deal with this.
