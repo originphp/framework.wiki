@@ -7,3 +7,4 @@
 - [ ] Soft Delete Concern
 - [ ] Exception generator
 - [ ] Fixture Generator (solo)
+- [ ] Query Object - For complex queries to reduce repo bloat
