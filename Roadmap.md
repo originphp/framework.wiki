@@ -1,5 +1,6 @@
 # 2.x - Ideas
 
+- [ ] Log rotation
 - [ ] Amazon S3 Storage engine
 - [ ] Zip Storage engine
 - [ ] SQL lite database engine
