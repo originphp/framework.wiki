@@ -13,5 +13,4 @@
 # 3.x Ideas (Dec 2020 - March 2021)
 
 - Minimum PHP 7.4 support
-- Remove model finders (this are no longer needed)
 - Typed properties
