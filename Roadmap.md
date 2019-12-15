@@ -2,7 +2,7 @@
 
 - [ ] Log rotation
 - [ ] Amazon S3 Storage engine
-- [ ] Zip Storage engine
+- [X] Zip Storage engine
 - [ ] SQLite database engine
 - [ ] Multiple Email Engines. E.g MailGun, refactor to use Socket
 - [ ] Soft Delete Concern
