@@ -14,3 +14,4 @@
 
 - Minimum PHP 7.4 support
 - Typed properties
+- Preloading
