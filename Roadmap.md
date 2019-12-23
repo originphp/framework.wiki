@@ -15,3 +15,4 @@
 - Minimum PHP 7.4 support
 - Typed properties
 - Preloading
+- OnError/OnSuccess refactor to register as callbacks
