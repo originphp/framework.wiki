@@ -16,3 +16,4 @@
 - Typed properties
 - Preloading
 - OnError/OnSuccess refactor to register as callbacks
+- Service Object Result - redesign maybe. errors() and success() method to check for data or error as per Google Json style guide. This also means changing how data is stored currently first level keys. 
