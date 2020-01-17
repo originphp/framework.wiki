@@ -9,6 +9,7 @@
 - [X] Exception generator
 - [ ] Fixture Generator (solo)
 - [X] Query Object - For complex queries to reduce repo bloat
+- [ ] OAuth 2 authentication for mailboxes
 
 # 3.x Ideas (Dec 2020 - March 2021)
 
