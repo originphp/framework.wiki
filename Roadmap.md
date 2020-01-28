@@ -13,12 +13,13 @@
 
 # 3.x Ideas (Dec 2020 - March 2021)
 
-- Minimum PHP 7.4 support
+- Minimum PHP 7.4 support (if it ships with ubuntu 20)
 - Typed properties
 - Preloading
 - OnError/OnSuccess refactor to register as callbacks
 - Service Object Result - redesign maybe. errors() and success() method to check for data or error as per Google Json style guide. This also means changing how data is stored currently first level keys. 
 - Model/Cacheable - The new calculate method was added, need to investigate if find counter should be adjusted to use this. Currently not done this to prevent breaking changes.
+- think of docker container using MySQL
 
 
 ## Investigate
