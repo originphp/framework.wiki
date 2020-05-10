@@ -22,3 +22,8 @@
 
 ## Investigate
 - To create a standalone console application, you would include the full framework which includes things like http, which is not needed and you would need to setup a paths.php and bootstrap for this to work.
+
+## Issues to consider going forward
+- Validation could be easier
+- Config not sure is most efficient, slight change can make this better
+- Not quoting of fields means can't used reserved words, need to think if this essential or not. 
