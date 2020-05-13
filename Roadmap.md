@@ -12,6 +12,9 @@
 - [ ] OAuth 2 authentication for mailboxes
 - [ ] Config - Lets say you were adding a Company.apiToken, I am having to add to .env.php and application.php which then reads the env var. This does not seem efficient.  Need a better method for this. Maybe just use config.php which loads array, and then only use env when needed.
 
+## Reconsider
+- [ ] Option to turn back on quoting of column names in SQL queries, this was implemented previously in GIT. 
+
 # 3.x Ideas (Dec 2020 - March 2021)
 - Preloading Support
 - OnError/OnSuccess refactor to register as callbacks
