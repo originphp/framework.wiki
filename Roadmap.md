@@ -12,7 +12,8 @@
 - [ ] OAuth 2 authentication for mailboxes
 - [ ] Config - Lets say you were adding a Company.apiToken, I am having to add to .env.php and application.php which then reads the env var. This does not seem efficient.  Need a better method for this. Maybe just use config.php which loads array, and then only use env when needed.
 - [ ] Add instructions to install explaining about docker
-- [ ] Custom docker environment to include PostgreSql out the box, and different ports.
+- [ ] Custom docker environment to maybe include PostgreSql out the box, and different ports.
+- [ ] DDE to include mino and Mailhog
 
 ## Reconsider
 - [ ] Option to turn back on quoting of column names in SQL queries, this was implemented previously in GIT. 
