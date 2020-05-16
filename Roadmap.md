@@ -11,17 +11,20 @@
 - [X] Query Object - For complex queries to reduce repo bloat
 - [ ] OAuth 2 authentication for mailboxes
 - [ ] Config - Lets say you were adding a Company.apiToken, I am having to add to .env.php and application.php which then reads the env var. This does not seem efficient.  Need a better method for this. Maybe just use config.php which loads array, and then only use env when needed.
+- [ ] Add instructions to install explaining about docker
 
 ## Reconsider
 - [ ] Option to turn back on quoting of column names in SQL queries, this was implemented previously in GIT. 
 
-# 3.x Ideas (Dec 2020 - March 2021)
+## 3.x Changes
+- Minimum PHP 7.4 support, since this is comes by default with Ubuntu
 - Preloading Support
 - OnError/OnSuccess refactor to register as callbacks
+
+# 3.x Ideas
 - Service Object Result - redesign maybe. errors() and success() method to check for data or error as per Google Json style guide. This also means changing how data is stored currently first level keys. 
 - Model/Cacheable - The new calculate method was added, need to investigate if find counter should be adjusted to use this. Currently not done this to prevent breaking changes.
 - think of docker container using MySQL
-
 
 ## Investigate
 - To create a standalone console application, you would include the full framework which includes things like http, which is not needed and you would need to setup a paths.php and bootstrap for this to work.
