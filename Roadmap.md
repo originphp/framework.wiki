@@ -20,6 +20,7 @@
 - Minimum PHP 7.4 support, since this is comes by default with Ubuntu
 - Preloading Support
 - OnError/OnSuccess refactor to register as callbacks
+- deprecate engine key and use className for ExampleEngine::class (lots of docs updating)
 
 # 3.x Ideas
 - Service Object Result - redesign maybe. errors() and success() method to check for data or error as per Google Json style guide. This also means changing how data is stored currently first level keys. 
