@@ -1,7 +1,7 @@
 # 2.x Ideas
 
 - [ ] Log rotation
-- [ ] Amazon S3 Storage engine
+- [X] Amazon S3 Storage engine
 - [X] Zip Storage engine
 - [ ] SQLite database engine
 - [ ] Multiple Email Engines. E.g MailGun, refactor to use Socket
@@ -29,6 +29,7 @@
 - Model/Cacheable - The new calculate method was added, need to investigate if find counter should be adjusted to use this. Currently not done this to prevent breaking changes.
 - think of docker container using MySQL
 - Logging/Caching should be converted to PSR compatible, this will allow for injecting into other packages, e.g storage. The static classes, especially Caching does not need to be changed. Logging, just have to remove argument type.
+- Cache:clear command will remove .env.php (Cached version), this cannot happen before for backward compatibility
 
 ## Investigate
 - To create a standalone console application, you would include the full framework which includes things like http, which is not needed and you would need to setup a paths.php and bootstrap for this to work.
