@@ -20,7 +20,7 @@
 - [ ] Option to turn back on quoting of column names in SQL queries, this was implemented previously in GIT. 
 
 ## 3.x Changes
-- Minimum PHP 7.4 support, since this is comes by default with Ubuntu
+- Minimum PHP 7.4 support, since this is the default version with Ubuntu 20.04
 - Preloading Support
 - OnError/OnSuccess refactor to register as callbacks
 - deprecate engine key and use className for ExampleEngine::class (lots of docs updating)
