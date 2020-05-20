@@ -14,6 +14,7 @@
 - [X] Add instructions to install explaining about docker
 - [X] Custom docker environment to maybe include PostgreSql out the box, and different ports.
 - [X] DDE to include mino and Mailhog
+- [ ] Copy/sync between storages
 
 ## Reconsider
 - [ ] Option to turn back on quoting of column names in SQL queries, this was implemented previously in GIT. 
