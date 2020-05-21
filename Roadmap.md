@@ -18,6 +18,7 @@
 
 ## Reconsider
 - [ ] Option to turn back on quoting of column names in SQL queries, this was implemented previously in GIT. 
+- [ ] new caching of .env can be confusing when developing, using env can access app_debug, switch this in the setup so the caching only happens when debug is off.
 
 ## 3.x Changes
 - Minimum PHP 7.4 support, since this is the default version with Ubuntu 20.04
