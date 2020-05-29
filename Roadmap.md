@@ -16,6 +16,7 @@
 - [X] DDE to include mino and Mailhog
 - [ ] Copy/sync between storages
 - [ ] FormHelper - between option, for after the label
+- [ ] Move docker folder to config folder
 
 ## Reconsider
 - [ ] Option to turn back on quoting of column names in SQL queries, this was implemented previously in GIT. 
