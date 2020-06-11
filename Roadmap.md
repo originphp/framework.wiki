@@ -9,14 +9,14 @@
 - [X] Exception generator
 - [ ] Fixture Generator (solo)
 - [X] Query Object - For complex queries to reduce repo bloat
-- [ ] OAuth 2 authentication for mailboxes
+- [ ] ~OAuth 2 authentication for mailboxes~ not possible with IMAP extension
 - [X] Config - changed to arrays
 - [X] Add instructions to install explaining about docker
 - [X] Custom docker environment to maybe include PostgreSql out the box, and different ports.
 - [X] DDE to include mino and Mailhog
 - [ ] Copy/sync between storages
 - [ ] FormHelper - between option, for after the label
-- [ ] Move docker folder to config folder
+- [X] Move docker folder to config folder
 
 ## Reconsider
 - [ ] Option to turn back on quoting of column names in SQL queries, this was implemented previously in GIT. 
