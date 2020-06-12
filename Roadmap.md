@@ -40,6 +40,7 @@
 
 ## Investigate
 - To create a standalone console application, you would include the full framework which includes things like http, which is not needed and you would need to setup a paths.php and bootstrap for this to work.
+- Schema, reading constraints has a different format as in migrations compared to when using schema etc)
 
 ## Issues to consider going forward
 - Not quoting of fields means can't used reserved words, need to think if this essential or not, bearing in mind the added extra overhead.
