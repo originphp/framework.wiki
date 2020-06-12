@@ -46,4 +46,4 @@
 - Not quoting of fields means can't used reserved words, need to think if this essential or not, bearing in mind the added extra overhead.
 - Changes to config application.php renamed to app.php, but data is still in App.xxxx maybe using upper first case for the letter, maybe just lower it.
 
-- The default naming conventions for indexes and foreignKeys, `idx_name` and 'fk_name`
+- The default naming conventions for indexes and foreignKeys, `idx_name` and `fk_name`
