@@ -48,3 +48,4 @@
 - Changes to config: application.php renamed to app.php, but data is still in App.xxxx maybe using upper first case for the letter, maybe just lower it.
 
 - The default naming conventions for indexes and foreignKeys, `idx_name` and `fk_name`
+- Convert Caching to PSR
