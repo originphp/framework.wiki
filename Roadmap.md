@@ -28,7 +28,7 @@
 - OnError/OnSuccess refactor to register as callbacks
 - deprecate engine key and use className for ExampleEngine::class (lots of docs updating)
 - rename pgsql engine to postgres
-- Depreciate View::view and elements maybe since view::render can handle this.
+- Depreciate View::view and probably elements. I think renderShared() and shortcut a shared folder.
 
 # 3.x Ideas
 - Service Object Result - redesign maybe. errors() and success() method to check for data or error as per Google Json style guide. This also means changing how data is stored currently first level keys. 
