@@ -1,9 +1,9 @@
 # 2.x Ideas
 
-- [ ] Log rotation
+- [X] Log rotation
 - [X] Amazon S3 Storage engine
 - [X] Zip Storage engine
-- [ ] SQLite database engine (in progress)
+- [X] SQLite database engine
 - [ ] Multiple Email Engines. E.g MailGun, refactor to use Socket
 - [ ] Soft Delete Concern
 - [X] Exception generator
@@ -28,14 +28,15 @@
 - OnError/OnSuccess refactor to register as callbacks
 - deprecate engine key and use className for ExampleEngine::class (lots of docs updating)
 - rename pgsql engine to postgres
+- View::render rename to view::renderView, view::view to view::render, then deprecate elements since these are locked to elements folder and some items are not shared. Using this alot to break up large views, hence the new view method. Need to keep backwards compatibility.
 
 # 3.x Ideas
 - Service Object Result - redesign maybe. errors() and success() method to check for data or error as per Google Json style guide. This also means changing how data is stored currently first level keys. 
 - Model/Cacheable - The new calculate method was added, need to investigate if find counter should be adjusted to use this. Currently not done this to prevent breaking changes.
-- think of docker container using MySQL
-- Logging/Caching should be converted to PSR compatible, this will allow for injecting into other packages, e.g storage. The static classes, especially Caching does not need to be changed. Logging, just have to remove argument type.
+- ~think of docker container using MySQL~
+- ~Logging/Caching should be converted to PSR compatible, this will allow for injecting into other packages, e.g storage. The static classes, especially Caching does not need to be changed. Logging, just have to remove argument type~. This has been implemented just bump version.
 - Cache:clear command will remove .env.php (Cached version), this cannot happen before for backward compatibility
-- Remove all optional `engine` and just use className, consider Even helpers, components etc
+- Remove all optional `engine` and just use className, consider Even helpers, components etc. Not sure about this as sometimes this makes things easier.
 - A more attractive HTTP debug error interface
 
 ## Investigate
@@ -44,6 +45,6 @@
 
 ## Issues to consider going forward
 - Not quoting of fields means can't used reserved words, need to think if this essential or not, bearing in mind the added extra overhead.
-- Changes to config application.php renamed to app.php, but data is still in App.xxxx maybe using upper first case for the letter, maybe just lower it.
+- Changes to config: application.php renamed to app.php, but data is still in App.xxxx maybe using upper first case for the letter, maybe just lower it.
 
 - The default naming conventions for indexes and foreignKeys, `idx_name` and `fk_name`
