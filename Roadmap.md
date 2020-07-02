@@ -25,7 +25,7 @@
 ## 3.x Changes
 - ~Minimum PHP 7.4 support, since this is the default version with Ubuntu 20.04~ too early
 - ~Preloading Support~
-- OnError/OnSuccess refactor to register as callbacks
+- [X] OnError/OnSuccess refactor to register as callbacks
 - ~deprecate engine key and use className for ExampleEngine::class~
 - [X] rename pgsql engine to postgres
 - [X] Depreciate View::view and probably elements. I think renderShared() and shortcut a shared folder.
