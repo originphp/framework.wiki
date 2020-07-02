@@ -23,15 +23,16 @@
 - [X] new caching of .env can be confusing when developing, using env can access app_debug, switch this in the setup so the caching only happens when debug is off.
 
 ## 3.x Changes
-- Minimum PHP 7.4 support, since this is the default version with Ubuntu 20.04
-- Preloading Support
+- ~Minimum PHP 7.4 support, since this is the default version with Ubuntu 20.04~ too early
+- ~Preloading Support~
 - OnError/OnSuccess refactor to register as callbacks
-- deprecate engine key and use className for ExampleEngine::class (lots of docs updating)
-- rename pgsql engine to postgres
-- Depreciate View::view and probably elements. I think renderShared() and shortcut a shared folder.
+- ~deprecate engine key and use className for ExampleEngine::class~
+- [X] rename pgsql engine to postgres
+- [X] Depreciate View::view and probably elements. I think renderShared() and shortcut a shared folder.
+- [X] Service Object Result, add `success` and `data` methods
 
 # 3.x Ideas
-- Service Object Result - redesign maybe. errors() and success(), data() to return data method to check for data or error as per Google Json style guide. This also means changing how data is stored currently first level keys. 
+
 - Model/Cacheable - The new calculate method was added, need to investigate if find counter should be adjusted to use this. Currently not done this to prevent breaking changes.
 - ~think of docker container using MySQL~
 - ~Logging/Caching should be converted to PSR compatible, this will allow for injecting into other packages, e.g storage. The static classes, especially Caching does not need to be changed. Logging, just have to remove argument type~. This has been implemented just bump version.
