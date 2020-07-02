@@ -38,6 +38,7 @@
 - Cache:clear command will remove .env.php (Cached version), this cannot happen before for backward compatibility
 - Remove all optional `engine` and just use className, consider Even helpers, components etc. Not sure about this as sometimes this makes things easier.
 - A more attractive HTTP debug error interface
+- Use the composer autoloader or remove the changing of the namespace option, recent update removed this config file but left the app.namespace configuration which is redudant.
 
 ## Investigate
 - To create a standalone console application, you would include the full framework which includes things like http, which is not needed and you would need to setup a paths.php and bootstrap for this to work.
