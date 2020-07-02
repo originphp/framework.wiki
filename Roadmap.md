@@ -31,7 +31,7 @@
 - Depreciate View::view and probably elements. I think renderShared() and shortcut a shared folder.
 
 # 3.x Ideas
-- Service Object Result - redesign maybe. errors() and success() method to check for data or error as per Google Json style guide. This also means changing how data is stored currently first level keys. 
+- Service Object Result - redesign maybe. errors() and success(), data() to return data method to check for data or error as per Google Json style guide. This also means changing how data is stored currently first level keys. 
 - Model/Cacheable - The new calculate method was added, need to investigate if find counter should be adjusted to use this. Currently not done this to prevent breaking changes.
 - ~think of docker container using MySQL~
 - ~Logging/Caching should be converted to PSR compatible, this will allow for injecting into other packages, e.g storage. The static classes, especially Caching does not need to be changed. Logging, just have to remove argument type~. This has been implemented just bump version.
