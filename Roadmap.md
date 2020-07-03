@@ -1,6 +1,6 @@
 # 3.x (draft)
 
-Will be released by November 2020, this is released is focus on upgrading minimum requirements, removing old deprecations and fixing
+Will be released in July 2020 this is release is focused on upgrading the minimum requirements, removing old deprecations and fixing
 design mistake.
 
 ## Requirements:
@@ -13,9 +13,9 @@ design mistake.
 - Service Object Result success method
 
 ## Breaking Changes
-- onError event, this is now used to register a callback
-- onSuccess event, this is now used to register a callback
-- afterPerform callback, this now is run even if email bounces
+- onError event, this is now used to register a callback, rename and then register.
+- onSuccess event, this is now used to register a callback, rename and then register.
+- afterPerform callback, this now is run even if email bounces, rename to onSuccess for similar behavior.
 - `View::element()` has been replaced with `View::renderShared()`, and folder has been moved.
 - `Mail::$attachments` is not longer accessible, use `Mail::attachments()` instead
 
