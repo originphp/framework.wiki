@@ -15,6 +15,8 @@ Breaking Changes
 - onError event, this is now used to register a callback
 - onSuccess event, this is now used to register a callback
 - afterPerform callback, this now is run even if email bounces
+- `View::element()` has been replaced with `View::renderShared()`, and folder has been moved.
+- `Mail::$attachments` is not longer accessible, use `Mail::attachments()` instead
 
 ## Ideas
 - [ ] Soft delete behavior
