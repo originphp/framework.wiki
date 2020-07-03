@@ -1,6 +1,7 @@
 # 3.x (draft)
 
-Will be released by November 2020.
+Will be released by November 2020, this is released is focus on upgrading minimum requirements, removing old deprecations and fixing
+design mistake.
 
 Requirements:
 
