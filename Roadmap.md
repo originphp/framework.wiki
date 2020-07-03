@@ -3,16 +3,16 @@
 Will be released by November 2020, this is released is focus on upgrading minimum requirements, removing old deprecations and fixing
 design mistake.
 
-Requirements:
+## Requirements:
 
 - PHP 7.3
 - PHPUnit 9
 
-New Features
+## New Features
 - Service Object Result data method
 - Service Object Result success method
 
-Breaking Changes
+## Breaking Changes
 - onError event, this is now used to register a callback
 - onSuccess event, this is now used to register a callback
 - afterPerform callback, this now is run even if email bounces
