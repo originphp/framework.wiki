@@ -14,10 +14,11 @@ design mistake.
 - Console option value parsing now accepts space, now you can  do `bin/console command --option value`
 
 ## Breaking Changes
-- onError event, this is now used to register a callback, rename and then register.
-- onSuccess event, this is now used to register a callback, rename and then register.
-- afterPerform callback, this now is run even if email bounces, rename to onSuccess for similar behavior.
-- `View::element()` has been replaced with `View::renderShared()`, and folder has been moved.
+- `onError` event, this is now used to register a callback, rename and then register.
+- `onSuccess` event, this is now used to register a callback, rename and then register.
+- `afterPerform` callback, this now is run even if email bounces, rename to `onSuccess` for similar behavior.
+- `View::element()` has been replaced with `View::renderShared()`
+- `View\Element` folder has been rename to `View\Shared`
 - `Mail::$attachments` is not longer accessible, use `Mail::attachments()` instead
 
 ## Ideas
