@@ -21,7 +21,7 @@ design mistake.
 - `Mail::$attachments` is not longer accessible, use `Mail::attachments()` instead
 
 ## Ideas
-- [ ] Soft delete behavior
+- [ ] Soft Delete Concern
 - [ ] Fixture generator solo
 - [ ] Seed generator
 - [ ] Copy and sync between storage volumes
