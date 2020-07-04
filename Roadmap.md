@@ -20,6 +20,7 @@ design mistake.
 - `View::element()` has been replaced with `View::renderShared()`
 - `View\Element` folder has been rename to `View\Shared`
 - `Mail::$attachments` is not longer accessible, use `Mail::attachments()` instead
+- Database engine `Pgsql` renamed to `Postgresql`
 
 ## Ideas
 - [ ] Soft Delete Concern
