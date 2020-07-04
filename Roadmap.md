@@ -9,8 +9,8 @@ design mistake.
 - PHPUnit 9
 
 ## New Features
-- Service Object Result data method
-- Service Object Result success method
+- Service Object Result `data` method
+- Service Object Result `success` method
 - Console option value parsing now accepts space, now you can  do `bin/console command --option value`
 - Mailbox added `onSuccess` callback
 
