@@ -24,6 +24,9 @@ design mistake.
 - `Mail::$attachments` is not longer accessible, use `Mail::attachments()` instead
 - Database engine `Pgsql` renamed to `Postgres`
 
+### PHP 7.3 new features
+- use `array_key_first` and `array_key_last`
+
 ### Ideas
 - [ ] Soft Delete Concern
 - [ ] Fixture generator solo
