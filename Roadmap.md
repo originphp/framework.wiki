@@ -12,13 +12,15 @@ design mistake.
 - Service Object Result data method
 - Service Object Result success method
 - Console option value parsing now accepts space, now you can  do `bin/console command --option value`
+- Mailbox added `onSuccess` callback
 
 ## Breaking Changes
-- `onError` event, this is now used to register a callback, rename and then register.
-- `onSuccess` event, this is now used to register a callback, rename and then register.
-- `afterPerform` callback, this now is run even if email bounces, rename to `onSuccess` for similar behavior.
+- `Job` `onError` hook, this is now used to register a callback, rename and then register.
+- `Job` `onSuccess` hook, this is now used to register a callback, rename and then register.
+- `Mailbox` `afterProcess` hook, this now is run even if email bounces, rename to `onSuccess` for similar behavior.
+- `Mailbox` `onError` hook, this is now used to register a callback, rename and then register.
 - `View::element()` has been replaced with `View::renderShared()`
-- `View\Element` folder has been rename to `View\Shared`
+- `View\Element` folder has been renamed to `View\Shared`
 - `Mail::$attachments` is not longer accessible, use `Mail::attachments()` instead
 - Database engine `Pgsql` renamed to `Postgres`
 
