@@ -11,6 +11,7 @@ design mistake.
 ## New Features
 - Service Object Result data method
 - Service Object Result success method
+- Console option value parsing now accepts space, now you can  do `bin/console command --option value`
 
 ## Breaking Changes
 - onError event, this is now used to register a callback, rename and then register.
