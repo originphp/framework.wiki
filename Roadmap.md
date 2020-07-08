@@ -36,6 +36,7 @@ design mistake.
 - [ ] Option to quote column names, this was removed previously due to overhead and promoting bad practice
 - [ ] Refactor Cache to use PSR friendly cache object
 - [ ] Rest controller for automatically handling rest requests
+- [ ] Maintenance feature
 
 ### 4.0
 Expected release Q4 2021
