@@ -37,6 +37,7 @@ design mistake.
 - [ ] Refactor Cache to use PSR friendly cache object
 - [ ] Rest controller for automatically handling rest requests
 - [ ] Maintenance feature
+- [ ] Queue retry failed jobs
 
 ### 4.0
 Expected release Q4 2021
