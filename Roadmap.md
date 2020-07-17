@@ -29,7 +29,7 @@ design mistake.
 
 ### Ideas
 - [ ] Soft Delete Concern
-- [ ] Fixture generator solo
+- [X] Fixture generator solo
 - [ ] Seed generator
 - [ ] Copy and sync between storage volumes
 - [ ] Form helper between option for after label
