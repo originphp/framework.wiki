@@ -38,6 +38,7 @@ design mistake.
 - [ ] Rest controller for automatically handling rest requests
 - [ ] Maintenance feature
 - [ ] Queue retry failed jobs
+- [ ] Queue completed jobs database table
 
 ### 4.0
 Expected release Q4 2021
