@@ -1,7 +1,7 @@
 # Roadmap
-## 3.x (draft)
-Will be released in July 2020 this is release is focused on upgrading the minimum requirements, removing old deprecations and fixing
-design mistake.
+## 3.0
+This release is focused on upgrading the minimum requirements, removing old deprecations and fixing
+design mistake (onError and onSuccess).
 
 ### Requirements:
 
