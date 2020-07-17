@@ -30,6 +30,7 @@ design mistake (onError and onSuccess).
 ### Ideas
 - [ ] Soft Delete Concern
 - [X] Fixture generator solo
+- [X] Preloading support
 - [ ] Seed generator
 - [ ] Copy and sync between storage volumes
 - [ ] Form helper between option for after label
@@ -44,5 +45,4 @@ design mistake (onError and onSuccess).
 Expected release July 2021
 
 - Minimum PHP 7.4
-- Minimum PHPUnit 10.
-- Preloading support
+- Minimum PHPUnit 10
