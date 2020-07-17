@@ -41,7 +41,7 @@ design mistake (onError and onSuccess).
 - [ ] Queue completed jobs database table
 
 ### 4.0
-Expected release Q4 2021
+Expected release July 2021
 
 - Minimum PHP 7.4
 - Minimum PHPUnit 10.
