@@ -40,6 +40,7 @@ design mistake (onError and onSuccess).
 - [ ] Maintenance feature
 - [ ] Queue retry failed jobs
 - [ ] Queue completed jobs database table
+- [ ] Refactor Exceptions to use properties
 
 ### 4.0
 Expected release July 2021
