@@ -1,5 +1,5 @@
 # Roadmap
-## 3.0
+## 3.0 [Released July 17th]
 This release is focused on upgrading the minimum requirements, removing old deprecations and fixing
 design mistake (onError and onSuccess).
 
@@ -33,7 +33,7 @@ design mistake (onError and onSuccess).
 - [X] Preloading support
 - [ ] Seed generator
 - [ ] Copy and sync between storage volumes
-- [ ] Form helper between option for after label
+- [X] Form helper option for adding after label (template)
 - [ ] Option to quote column names, this was removed previously due to overhead and promoting bad practice
 - [ ] Refactor Cache to use PSR friendly cache object
 - [ ] Rest controller for automatically handling rest requests
