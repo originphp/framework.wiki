@@ -37,10 +37,11 @@ design mistake (onError and onSuccess).
 - [ ] Option to quote column names, this was removed previously due to overhead and promoting bad practice
 - [ ] Refactor Cache to use PSR friendly cache object
 - [ ] Rest controller for automatically handling rest requests
-- [ ] Maintenance feature
+- [X] Maintenance mode
 - [ ] Queue retry failed jobs
 - [ ] Queue completed jobs database table
 - [ ] Refactor Exceptions to use properties
+- [ ] Firewall Middleware, deprecate whitelist/blacklist use block and allow
 
 ### 4.0
 Expected release July 2021
