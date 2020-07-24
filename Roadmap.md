@@ -45,6 +45,7 @@ design mistake (onError and onSuccess).
 - [X] Add functionality to test Jobs added to Queue
 - [X] Add functionality to test Mailers dispatched through Queue
 - [ ] Refactor Validation to work through arrays so this can be reused
+- [ ] Refactor Form Helper to work with array (data|errors), validation errors etc, add isFieldError
 
 ### 4.0
 Expected release July 2021
