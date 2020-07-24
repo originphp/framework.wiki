@@ -42,6 +42,9 @@ design mistake (onError and onSuccess).
 - [ ] Queue completed jobs database table
 - [ ] Refactor Exceptions to use properties
 - [ ] Firewall Middleware, deprecate whitelist/blacklist use block and allow
+- [X] Add functionality to test Jobs added to Queue
+- [X] Add functionality to test Mailers dispatched through Queue
+- [ ] Refactor Validation to work through arrays so this can be reused
 
 ### 4.0
 Expected release July 2021
