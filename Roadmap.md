@@ -52,3 +52,6 @@ Expected release July 2021
 
 - Minimum PHP 7.4
 - Minimum PHPUnit 10
+
+### Planned Breaking Changes
+- None
