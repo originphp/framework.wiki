@@ -44,8 +44,7 @@ design mistake (onError and onSuccess).
 - [ ] Firewall Middleware, deprecate whitelist/blacklist use block and allow
 - [X] Add functionality to test Jobs added to Queue
 - [X] Add functionality to test Mailers dispatched through Queue
-- [ ] Refactor Validation to work through arrays so this can be reused
-- [ ] Refactor Form Helper to work with array (data|errors), validation errors etc, add isFieldError
+- [ ] Refactor Validation to work through arrays so this can be reused (BC)
 
 ### 4.0
 Expected release July 2021
@@ -54,4 +53,4 @@ Expected release July 2021
 - Minimum PHPUnit 10
 
 ### Planned Breaking Changes
-- None
+- Decouple all validation from Model, using the Validator class. This will run on all data and not just modified. Present key w
