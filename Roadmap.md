@@ -53,4 +53,4 @@ Expected release July 2021
 - Minimum PHPUnit 10
 
 ### Planned Breaking Changes
-- Decouple all validation from Model, using the Validator class. This will run on all data and not just modified. Present key w
+- Using the validator class might cause breaking changes as all data is checked not just modified.
