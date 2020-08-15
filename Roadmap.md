@@ -53,5 +53,5 @@ Expected release July 2021
 - Minimum PHPUnit 10
 
 ### Planned Breaking Changes
-- Using the validator class might cause breaking changes as all data is checked not just modified.
+- ValidatorTrait will cause breaking changes as all data is checked not just modified, for example `isUnique`
 - ServiceObject dispatch change return type from `?Result` to `Result`
