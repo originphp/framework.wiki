@@ -55,3 +55,4 @@ Expected release July 2021
 ### Planned Breaking Changes
 - ValidatorTrait will cause breaking changes as all data is checked not just modified, for example `isUnique`
 - ServiceObject dispatch change return type from `?Result` to `Result`
+- Service Result to throw error if missing data or error or has both
