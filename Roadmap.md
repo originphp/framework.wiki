@@ -54,3 +54,4 @@ Expected release July 2021
 
 ### Planned Breaking Changes
 - Using the validator class might cause breaking changes as all data is checked not just modified.
+- ServiceObject dispatch change return type from `?Result` to `Result`
