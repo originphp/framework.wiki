@@ -45,7 +45,7 @@ design mistake (onError and onSuccess).
 - [X] Add functionality to test Jobs added to Queue
 - [X] Add functionality to test Mailers dispatched through Queue
 - [ ] Refactor Validation to work through arrays so this can be reused (BC)
-- [ ] Separate plugins from bootstrap, and move this to base application
+- [ ] ~Separate plugins from bootstrap, and move this to base application~
 
 
 ### 4.0
@@ -58,4 +58,4 @@ Expected release July 2021
 - ValidatorTrait will cause breaking changes as all data is checked not just modified, for example `isUnique`
 - ServiceObject dispatch change return type from `?Result` to `Result`
 - Service Result to throw error if missing data or error or has both
-- Router:add, method + type, one is condition one is default value, I think these both should be conditions, think how to deal with this.
+- Model FindAll will return Collection on no results, use $collection->isEmpty instead of empty($collection) or !$collection
