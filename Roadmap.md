@@ -28,6 +28,8 @@ design mistake (onError and onSuccess).
 - use `array_key_first` and `array_key_last`
 
 ### Ideas
+- [ ] Html::table for automatically generating tables
+- [ ] Html::list for list
 - [ ] Soft Delete Concern
 - [X] Fixture generator solo
 - [X] Preloading support
