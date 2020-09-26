@@ -61,3 +61,4 @@ Expected release July 2021
 - ServiceObject dispatch change return type from `?Result` to `Result`
 - Service Result to throw error if missing data or error or has both
 - Model FindAll will return Collection on no results, use $collection->isEmpty instead of empty($collection) or !$collection
+- Break changes in Storage 2.0, so apps created before September will need to refactored if upgrading. (note)
