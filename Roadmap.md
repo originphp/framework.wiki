@@ -48,7 +48,7 @@ design mistake (onError and onSuccess).
 - [X] Add functionality to test Mailers dispatched through Queue
 - [ ] Refactor Validation to work through arrays so this can be reused (BC)
 - [ ] ~Separate plugins from bootstrap, and move this to base application~
-- [ ] Form Helper still not flexible enough when trying to work with complicated CSS, e.g Bootstrap Horizontal forms, it makes more sense to switch from templates, to just div, and label, then any surrounding code can be added with ease. (BC)
+- [ ] Form Helper still not flexible enough when trying to work with complicated CSS, e.g Bootstrap Horizontal forms, it makes more sense to switch from templates, to just div, label and error (use function $this->controlError('foo') maybe?), then any surrounding code can be added with ease. (BC)
 - [ ] Adjust Form helper, so text control so that it can work with HTML 5 input elements (if they wish) still not supported by all browsers.
 
 ### 4.0
