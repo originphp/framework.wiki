@@ -35,3 +35,6 @@ Expected release July 2021
 - Model FindAll will return Collection on no results, use $collection->isEmpty instead of empty($collection) or !$collection
 - Break changes in Storage 2.0, so apps created before September will need to refactored if upgrading. (note)
 - Filesystem has been upgraded to 2.0
+
+### Other
+- ConsoleApplication::addCommand is not consistent with addMiddleware which accepts arguments, but middleware all objects need to be loaded in memory but a command not. Something to think about
