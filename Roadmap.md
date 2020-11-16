@@ -38,4 +38,5 @@ Expected release July 2021
 - Filesystem has been upgraded to 2.0
 
 ### Other
+- Initiate the separate packages if this is all working
 - ConsoleApplication::addCommand is not consistent with addMiddleware which accepts arguments, but middleware all objects need to be loaded in memory but a command not. Something to think about
