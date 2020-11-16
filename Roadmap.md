@@ -29,6 +29,7 @@ Expected release July 2021
 - Minimum PHPUnit 10
 
 ### Planned Breaking Changes
+- Move the core/bootstrap.php to separate folder maybe framework/config, change the app settings as well. If somebody uses core package, this should not be in there.
 - ValidatorTrait will cause breaking changes as all data is checked not just modified, for example `isUnique`
 - ServiceObject dispatch change return type from `?Result` to `Result`
 - Service Result to throw error if missing data or error or has both
