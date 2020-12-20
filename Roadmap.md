@@ -42,3 +42,4 @@ Expected release July 2021
 ### Other
 - Initiate the separate packages if this is all working
 - ConsoleApplication::addCommand is not consistent with addMiddleware which accepts arguments, but middleware all objects need to be loaded in memory but a command not. Something to think about
+- Consistency with function naming, using lots of isX toX in places but in others no example. Number helper toPercent vs percent
