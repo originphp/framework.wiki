@@ -44,4 +44,6 @@ Expected release July 2021
 - ConsoleApplication::addCommand is not consistent with addMiddleware which accepts arguments, but middleware all objects need to be loaded in memory but a command not. Something to think about
 - Consistency with function naming, using lots of isX toX in places but in others no example. Number helper toPercent vs percent
 
+- Maybe change name of Resolver to App so more functionality can be added here.
+
 I think what is important is that this is as intuitive as possible, this means need to ignore any ruby item when this is the case. For example, Validation Between is better than range.
