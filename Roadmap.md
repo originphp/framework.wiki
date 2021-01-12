@@ -45,6 +45,5 @@ Expected release July 2021
 - Consistency with function naming, using lots of isX toX in places but in others no example. Number helper toPercent vs percent
 - Maybe change name of Resolver to App so more functionality can be added here.
 - Model finderCount & calculate count, need to look into how to not duplicate code, but calculate also triggers callsbacks, so need to think how to rewrite or use.
-- To consider, moving where the doting is processed. I have moved this to backend, but really I am thinking it should be in front part. An example of this, .env is overriding phpunit vars if set.
 
 I think what is important is that this is as intuitive as possible, this means need to ignore any ruby item when this is the case. For example, Validation Between is better than range.
