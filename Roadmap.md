@@ -22,6 +22,7 @@
 - [ ] Form Helper still not flexible enough when trying to work with complicated CSS, e.g Bootstrap Horizontal forms, it makes more sense to switch from templates, to just div, label and error (use function $this->controlError('foo') maybe?), then any surrounding code can be added with ease. (BC)
 - [ ] Adjust Form helper, so text control so that it can work with HTML 5 input elements (if they wish) still not supported by all browsers.
 - [ ] Email Transports, e.g. SendGrid etc
+- [ ] Adjust IDS to use PSR Logger
 
 ### 4.0
 Expected release July 2021
