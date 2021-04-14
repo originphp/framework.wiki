@@ -41,7 +41,7 @@ Expected release July 2021
 - Break changes in Storage 2.0, so apps created before September will need to refactored if upgrading. (note)
 - Filesystem has been upgraded to 2.0
 - Defer library clashes with Swoole, and is used alot by many packages, next version should include namespace for function to prevent this. [idea]
-- Request object split into ServerRequest and Request to keep compatability, but be able to set values incase of working with Swoole or Roadrunner when PSR request already built.
+- Redesign Request so it only works with data and use factory to create request from globals
 
 ### Other
 - Initiate the separate packages if this is all working
