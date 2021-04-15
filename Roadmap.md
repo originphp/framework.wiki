@@ -43,6 +43,7 @@ Expected release July 2021
 - Defer library clashes with Swoole, and is used alot by many packages, next version should include namespace for function to prevent this. [idea]
 - Redesign Request so it only works with data and use factory to create request from globals, remove setting and used typed property if they need to be overridden.
 - Look at Typed properties on framework, issues with typed properties that optionally null, i think this complicates things.
+- Change request query, data, params, cookies etc to return default value (pending)
 
 ### Other
 - Initiate the separate packages if this is all working
