@@ -23,6 +23,8 @@
 - [ ] Adjust Form helper, so text control so that it can work with HTML 5 input elements (if they wish) still not supported by all browsers.
 - [ ] Email Transports, e.g. SendGrid etc
 - [ ] Adjust IDS to use PSR Logger
+- [ ] Plugin installer should not modifying config to load plugin, this is messey. Remove this feature.
+- [ ] Consider a base plugin class, which can be loaded in config/plugins.php
 
 ### 4.0
 Expected release July 2021
