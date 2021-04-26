@@ -25,6 +25,7 @@
 - [ ] Adjust IDS to use PSR Logger
 - [ ] Plugin installer should not modifying config to load plugin, this is messey. Remove this feature.
 - [ ] Consider a base plugin class, which can be loaded in config/plugins.php
+- [ ] Consider increasing performance by only allowing loadComponent,LoadHelper etc to use class names with namespace, this will eliminate constant resolving of everything. Possible issues is similar objects, but maybe an alias key in setting?
 
 ### 4.0
 Expected release July 2021
