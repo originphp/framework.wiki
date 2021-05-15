@@ -29,7 +29,7 @@
 - [ ] Publisher, subscribe method renamed to addSubscriber, its clearer. Maybe this is the direction to go in.
 
 ### 4.0
-Expected release July 2021
+Expected release ~July 2021~ April 21 2022
 
 - Minimum PHP ~7.4~ 8.0
 - Minimum PHPUnit 10?
