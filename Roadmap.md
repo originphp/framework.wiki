@@ -26,12 +26,13 @@
 - [ ] Plugin installer should not modifying config to load plugin, this is messey. Remove this feature.
 - [ ] Consider a base plugin class, which can be loaded in config/plugins.php
 - [ ] Consider increasing performance by only allowing loadComponent,LoadHelper etc to use class names with namespace, this will eliminate constant resolving of everything. Possible issues is similar objects, but maybe an alias key in setting?
+- [ ] Publisher, subscribe method renamed to addSubscriber, its clearer. Maybe this is the direction to go in.
 
 ### 4.0
 Expected release July 2021
 
-- Minimum PHP 7.4
-- Minimum PHPUnit 10
+- Minimum PHP ~7.4~ 8.0
+- Minimum PHPUnit 10?
 
 ### Planned Breaking Changes
 - Type properties will be used, this will break everything, models, jobs, commands where properties are overridden. Some how to check rector.
@@ -54,6 +55,5 @@ Expected release July 2021
 - Consistency with function naming, using lots of isX toX in places but in others no example. Number helper toPercent vs percent
 - Maybe change name of Resolver to App so more functionality can be added here.
 - Model finderCount & calculate count, need to look into how to not duplicate code, but calculate also triggers callbacks, so need to think how to rewrite or use.
-- Publisher, subscribe method renamed to addSubscriber, its clearer. Maybe this is the direction to go in.
 
 I think what is important is that this is as intuitive as possible, this means need to ignore any ruby item when this is the case. For example, Validation Between is better than range.
