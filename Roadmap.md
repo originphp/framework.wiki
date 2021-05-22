@@ -27,6 +27,7 @@
 - [ ] Consider a base plugin class, which can be loaded in config/plugins.php
 - [ ] Consider increasing performance by only allowing loadComponent,LoadHelper etc to use class names with namespace, this will eliminate constant resolving of everything. Possible issues is similar objects, but maybe an alias key in setting?
 - [ ] Publisher, subscribe method renamed to addSubscriber, its clearer. Maybe this is the direction to go in.
+- [ ] Consider have an ability to work with multiple seed files, allowing users to load different seed files at different times
 
 ### 4.0
 Expected release ~July 2021~ April 21 2022
