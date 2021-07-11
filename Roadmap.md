@@ -32,7 +32,7 @@
 ### 4.0
 Expected release ~July 2021~ April 21 2022
 
-- Minimum PHP ~7.4~ 8.0
+- Minimum PHP 7.4 or 8.0. Need to check rhel based distributions
 - Minimum PHPUnit 10?
 
 ### Planned Breaking Changes
@@ -56,5 +56,7 @@ Expected release ~July 2021~ April 21 2022
 - Consistency with function naming, using lots of isX toX in places but in others no example. Number helper toPercent vs percent
 - Maybe change name of Resolver to App so more functionality can be added here.
 - Model finderCount & calculate count, need to look into how to not duplicate code, but calculate also triggers callbacks, so need to think how to rewrite or use.
+
+There still seems to be lack of consistently when it comes to function names, due to my initial resistance against getter setter method names setX, getX however most methods already include a verb to describe what is being done, therefore I think most functions will be renamed to allow follow this standard in the future.
 
 I think what is important is that this is as intuitive as possible, this means need to ignore any ruby item when this is the case. For example, Validation Between is better than range.
