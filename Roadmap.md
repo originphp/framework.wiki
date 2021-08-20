@@ -29,6 +29,7 @@
 - [ ] Publisher, subscribe method renamed to addSubscriber, its clearer. Maybe this is the direction to go in.
 - [ ] Consider have an ability to work with multiple seed files, allowing users to load different seed files at different times
 
+
 ### 4.0
 Expected release ~July 2021~ April 21 2022
 
@@ -56,6 +57,7 @@ Expected release ~July 2021~ April 21 2022
 - Consistency with function naming, using lots of isX toX in places but in others no example. Number helper toPercent vs percent
 - Maybe change name of Resolver to App so more functionality can be added here.
 - Model finderCount & calculate count, need to look into how to not duplicate code, but calculate also triggers callbacks, so need to think how to rewrite or use.
+- Command line maybe use multiple short options ,e.g -abcd
 
 There still seems to be lack of consistently when it comes to function names, due to my initial resistance against getter setter method names setX, getX however most methods already include a verb to describe what is being done, therefore I think most functions will be renamed to allow follow this standard in the future.
 
